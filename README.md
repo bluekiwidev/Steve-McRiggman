@@ -2,4 +2,4 @@
 
 Steve is our testing rig for measuring tensile strength of 3d printed parts
 
-So what if I used Claude. Its been really busy this week for me and I don't have time to write code for the testing rig.
+So what if I used Claude? Its been really busy this week for me and I don't have time to write code for the testing rig.
