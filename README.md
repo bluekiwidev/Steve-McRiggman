@@ -2,4 +2,15 @@
 
 Steve is our testing rig for measuring material strength of 3D printed parts
 
+## Software used
+ - [Arduino IDE](https://www.arduino.cc/en/software/) for coding
+ - [Serial Studio Pro](https://serial-studio.com) for making graphs and recording data
+
+## 3D models used
+ - Custom Pulleys
+ - [Arduino and LCD case adapted from here](https://www.printables.com/model/18770-arduino-uno-dfrobot-lcd-shield-case)
+
+
+
+
 So what if I used Claude? Its been really busy this week for me and I don't have time to write code for the testing rig. At least I'm disclosing it rather than some other people...
