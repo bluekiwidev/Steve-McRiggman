@@ -4,7 +4,7 @@ Steve is our testing rig for measuring material strength of 3D printed parts
 
 ## Software used
  - [Arduino IDE](https://www.arduino.cc/en/software/) for coding
- - [Serial Studio Pro](https://serial-studio.com) for making graphs and recording data
+ - [Serial Studio Pro](https://serial-studio.com) for making realtime graphs and recording data
 
 ## 3D models used
  - Custom Pulleys
