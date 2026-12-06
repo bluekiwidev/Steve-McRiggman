@@ -9,6 +9,7 @@ Steve is our testing rig for measuring material strength of 3D printed parts
 ## 3D models used
  - Custom Pulleys
  - [Arduino and LCD case adapted from here](https://www.printables.com/model/18770-arduino-uno-dfrobot-lcd-shield-case)
+ - Test hooks used are from [CNC Kitchen](https://www.printables.com/model/99053-cnc-kitchen-test-hook)
 
 
 
